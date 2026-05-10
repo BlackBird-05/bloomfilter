@@ -1,0 +1,3 @@
+python=>3.14
+bitarray=>5.2.1
+mmh3=>3.8.1
